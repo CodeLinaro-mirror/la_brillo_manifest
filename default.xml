@@ -171,4 +171,39 @@
   <project path="system/weaved" name="platform/system/weaved" groups="bdk" />
   <project path="system/webservd" name="platform/system/webservd" groups="bdk" />
 
+  <!-- BEGIN starter boards -->
+  <!-- Intel Edison -->
+  <project path="device/intel/edison"
+           name="device/intel/edison"
+           groups="edison" />
+  <project path="hardware/bsp/intel"
+           name="platform/hardware/bsp/intel"
+           groups="edison" />
+  <project path="hardware/bsp/kernel/intel/edison-3.10"
+           name="platform/hardware/bsp/kernel/intel"
+           revision="edison-3.10"
+           groups="edison" />
+  <!-- Qualcomm Dragonboard -->
+  <project path="device/qcom/dragonboard"
+           name="device/qcom/dragonboard"
+           groups="dragonboard" />
+  <project path="hardware/bsp/qcom"
+           name="platform/hardware/bsp/qcom"
+           groups="dragonboard" />
+  <project path="hardware/bsp/kernel/qcom/qcom-msm-3.10"
+           name="platform/hardware/bsp/kernel/qcom"
+           revision="qcom-msm-3.10"
+           groups="dragonboard" />
+  <!-- Marvell Abox -->
+  <project path="device/marvell/abox_edge"
+           name="device/marvell/abox_edge"
+           groups="abox" />
+  <project path="hardware/bsp/marvell"
+           name="platform/hardware/bsp/marvell"
+           groups="abox" />
+  <project path="hardware/bsp/kernel/marvell/pxa-3.14"
+           name="platform/hardware/bsp/kernel/marvell"
+           revision="pxa-3.14"
+           groups="abox" />
+  <!-- END starter boards -->
 </manifest>
