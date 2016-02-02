@@ -47,7 +47,6 @@
   <project path="external/avahi" name="platform/external/avahi" groups="bdk" />
   <project path="external/bison" name="platform/external/bison" groups="pdk,bdk" />
   <project path="external/boringssl" name="platform/external/boringssl" groups="pdk,bdk" />
-  <project path="external/bouncycastle" name="platform/external/bouncycastle" groups="pdk,bdk" />
   <project path="external/bsdiff" name="platform/external/bsdiff" groups="pdk,bdk" />
   <project path="external/bzip2" name="platform/external/bzip2" groups="pdk,bdk" />
   <project path="external/c-ares" name="platform/external/c-ares" groups="bdk" />
