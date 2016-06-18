@@ -14,7 +14,7 @@
   <project groups="bdk" name="device/generic/x86" revision="81ce753ec0014fe404c4eec3ac6d04504356a638" upstream="refs/heads/pre-M11"/>
   <project groups="bdk" name="device/generic/x86_64" revision="138339be1da9b0f34befe3751b0bae874d7253db" upstream="refs/heads/pre-M11"/>
   <project groups="apq8076" name="device/qcom/common" revision="cadbab1ef99c66cf0dfc27d50818c34f42e7f5b6" upstream="refs/heads/LBR.BR.1.0"/>
-  <project groups="apq8076" name="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
+  <project groups="apq8076" name="quic/la/external/live555" path="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
   <project groups="apq8076" name="kernel/lk" path="hardware/bsp/qcom/bootable/bootloader/lk" revision="2375eb8d1b1e640a3ca0ba56857b6000cb929237" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="kernel/msm-3.10" path="hardware/bsp/kernel/qcom/qcom-msm-3.10" revision="3815c3744d9e037d72ff8a8af77539a922570ff8" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="bdk" name="platform/bionic" path="bionic" revision="671e6b20eabd0a1ab973f77dff272a00a4096ee7" upstream="refs/heads/pre-M11"/>
@@ -183,6 +183,6 @@
   <project groups="qcom" name="platform/vendor/qcom-opensource/wlan/prima" path="hardware/bsp/qcom/opensource/wlan/prima" revision="501953202959612e716cd244495cc02afc279a9a" upstream="refs/heads/LA.BR.1.3.2"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_32" path="device/qcom/apq8076" revision="5b78f8ca3b9f31fd9e2f3b5fb96f751415a06585" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_64" path="device/qcom/apq8076_64" revision="f336423c886b5a5c22f0fbf372afd7e516225fef" upstream="refs/heads/LBR.BR.1.0"/>
-  <project groups="bdk" name="product/google/common" revision="9aa94ce9ee7680ca776483a5215b7d74bedc38f7" upstream="refs/heads/pre-M11"/>
-  <project groups="bdk" name="product/google/example-ledflasher" revision="23d2c98ec4798d5b4d7ffe152a2fb12609c023d8" upstream="refs/heads/pre-M11"/>
+  <project groups="bdk" name="quic/la/product/google/common" path="product/google/common" revision="9aa94ce9ee7680ca776483a5215b7d74bedc38f7" upstream="refs/heads/pre-M11"/>
+  <project groups="bdk" name="quic/la/product/google/example-ledflasher" path="product/google/example-ledflasher" revision="23d2c98ec4798d5b4d7ffe152a2fb12609c023d8" upstream="refs/heads/pre-M11"/>
 </manifest>
