@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote fetch="git://codeaurora.org/quic/la" name="caf" review="codeaurora.org"/>
-  <default remote="caf" revision="refs/heads/pre-M11"/>
+  <remote fetch="git://codeaurora.org/quic/la" name="caf-la" review="codeaurora.org"/>
+  <remote fetch="git://codeaurora.org" name="caf" review="codeaurora.org"/>
+  <default remote="caf-la" revision="refs/heads/pre-M11"/>
   <project groups="bdk" name="device/generic/arm64" revision="39249053f37b7f9633eb406af3dbedfea7bf8b3e" upstream="refs/heads/pre-M11"/>
   <project groups="bdk" name="device/generic/armv7-a-neon" revision="0e7af778b59c0ff590e21fcce8cfc9176dc0d13d" upstream="refs/heads/pre-M11"/>
   <project groups="bdk,bdk-cli" name="device/generic/brillo" revision="0c4ecd436fe50ce9ac9e075a298871712509ca93" upstream="refs/heads/pre-M11"/>
@@ -17,7 +18,7 @@
   <project groups="apq8076" name="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
   <project groups="apq8076" name="kernel/lk" path="hardware/bsp/qcom/bootable/bootloader/lk" revision="ba9987b144f13e2bb1ac8ce619b580fd58d09457" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="kernel/msm-3.10" path="hardware/bsp/kernel/qcom/qcom-msm-3.10" revision="7cdedb460578dd716d1897d489d18166e37b1698" upstream="refs/heads/LBR.BR.1.0"/>
-  <project name="quic/le/mdm/reboot-daemon" path="hardware/bsp/qcom/reboot-daemon" revision="79db5f9d6d94a9a55cd04dfd93a4a77a94c10c7d" upstream="refs/heads/mdm-ss-mgr.lnx.1.0-rel"/>
+  <project name="quic/le/mdm/reboot-daemon" path="hardware/bsp/qcom/reboot-daemon" revision="79db5f9d6d94a9a55cd04dfd93a4a77a94c10c7d" remote="caf" upstream="refs/heads/mdm-ss-mgr.lnx.1.0-rel"/>
   <project groups="bdk" name="platform/bionic" path="bionic" revision="671e6b20eabd0a1ab973f77dff272a00a4096ee7" upstream="refs/heads/pre-M11"/>
   <project groups="bdk" name="platform/bootable/recovery" path="bootable/recovery" revision="c5ac7c8ea0d3fd26922ac3361e0f91c4724c7d66" upstream="refs/heads/pre-M11"/>
   <project groups="bdk" name="platform/build" path="build" revision="c6b29e916e1fcc9b0a771c05f5820862706a1f9b" upstream="refs/heads/pre-M11">
