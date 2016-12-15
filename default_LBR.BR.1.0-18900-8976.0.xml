@@ -192,6 +192,6 @@
   <project groups="apq8076" name="platform/vendor/qcom-opensource/wlan/prima" path="hardware/bsp/kernel/qcom/qcom-msm-3.10/drivers/staging/prima" revision="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_32" path="device/qcom/apq8076" revision="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_64" path="device/qcom/apq8076_64" revision="refs/heads/LBR.BR.1.0"/>
-  <project groups="bdk" name="product/google/common"/>
-  <project groups="bdk" name="product/google/example-ledflasher"/>
+  <project groups="bdk" name="quic/la/product/google/common" path="product/google/common"/>
+  <project groups="bdk" name="quic/la/product/google/example-ledflasher" path="product/google/example-ledflasher"/>
 </manifest>

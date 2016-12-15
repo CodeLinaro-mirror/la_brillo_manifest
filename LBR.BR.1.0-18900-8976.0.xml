@@ -192,6 +192,6 @@
   <project groups="apq8076" name="platform/vendor/qcom-opensource/wlan/prima" path="hardware/bsp/kernel/qcom/qcom-msm-3.10/drivers/staging/prima" revision="ef23044fa2db3b813ad11c4f05d645921cfc4746" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_32" path="device/qcom/apq8076" revision="e0ce30b5d45ba2f67b71e9c1ff004fac1393fc40" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_64" path="device/qcom/apq8076_64" revision="c76b89a0d3838bc581e74bf86515240f2fd51619" upstream="refs/heads/LBR.BR.1.0"/>
-  <project groups="bdk" name="product/google/common" revision="084b1f336dae8e49700387d9c4c33aee225154e2" upstream="refs/heads/brillo-m13-stable"/>
-  <project groups="bdk" name="product/google/example-ledflasher" revision="23d2c98ec4798d5b4d7ffe152a2fb12609c023d8" upstream="refs/heads/brillo-m13-stable"/>
+  <project groups="bdk" name="quic/la/product/google/common" path="product/google/common" revision="084b1f336dae8e49700387d9c4c33aee225154e2" upstream="refs/heads/brillo-m13-stable"/>
+  <project groups="bdk" name="quic/la/product/google/example-ledflasher" path="product/google/example-ledflasher" revision="23d2c98ec4798d5b4d7ffe152a2fb12609c023d8" upstream="refs/heads/brillo-m13-stable"/>
 </manifest>
