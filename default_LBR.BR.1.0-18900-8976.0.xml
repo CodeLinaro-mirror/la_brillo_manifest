@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote fetch="git://codeaurora.org/quic/la" name="caf" review="codeaurora.org"/>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
   <default remote="caf" revision="refs/heads/brillo-m13-stable"/>
   <project groups="bdk" name="device/generic/arm64"/>
   <project groups="bdk" name="device/generic/armv7-a-neon"/>
@@ -14,7 +14,7 @@
   <project groups="bdk" name="device/generic/x86"/>
   <project groups="bdk" name="device/generic/x86_64"/>
   <project groups="apq8076" name="device/qcom/common" revision="refs/heads/LBR.BR.1.0"/>
-  <project groups="apq8076" name="external/live555" revision="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
+  <project groups="apq8076" name="quic/la/external/live555" path="external/live555" revision="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
   <project groups="apq8076" name="kernel/lk" path="hardware/bsp/qcom/bootable/bootloader/lk" revision="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="kernel/msm-3.10" path="hardware/bsp/kernel/qcom/qcom-msm-3.10" revision="refs/heads/LBR.BR.1.0"/>
   <project name="quic/le/mdm/reboot-daemon" path="hardware/bsp/qcom/reboot-daemon" revision="refs/heads/mdm-ss-mgr.lnx.1.0-rel"/>

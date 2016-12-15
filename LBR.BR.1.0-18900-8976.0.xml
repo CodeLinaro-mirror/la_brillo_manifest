@@ -14,7 +14,7 @@
   <project groups="bdk" name="device/generic/x86" revision="81ce753ec0014fe404c4eec3ac6d04504356a638" upstream="refs/heads/brillo-m13-stable"/>
   <project groups="bdk" name="device/generic/x86_64" revision="fb3fa9fc21f200a77cd4b4d1df01302ade359d1c" upstream="refs/heads/brillo-m13-stable"/>
   <project groups="apq8076" name="device/qcom/common" revision="60ac9d8364e3506ed2e0c205dc3c66ca70e7bf95" upstream="refs/heads/LBR.BR.1.0"/>
-  <project groups="apq8076" name="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
+  <project groups="apq8076" name="quic/la/external/live555" path="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
   <project groups="apq8076" name="kernel/lk" path="hardware/bsp/qcom/bootable/bootloader/lk" revision="42c4a1ededff8c352d96d843c43c3b2cd517bb95" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="kernel/msm-3.10" path="hardware/bsp/kernel/qcom/qcom-msm-3.10" revision="d5feca4007e1661deaec1b6e3a411d05fc2c8d71" upstream="refs/heads/LBR.BR.1.0"/>
   <project name="quic/le/mdm/reboot-daemon" path="hardware/bsp/qcom/reboot-daemon" revision="ef84bd5b948563d06e9da2000155c505a70cf875" upstream="refs/heads/mdm-ss-mgr.lnx.1.0-rel"/>
