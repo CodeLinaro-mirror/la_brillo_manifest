@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote fetch="https://source.codeaurora.org/quic/la/" name="caf" review="codeaurora.org"/>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
   <default remote="caf" revision="refs/heads/brillo-m13-stable"/>
   <project groups="bdk" name="device/generic/arm64" revision="39249053f37b7f9633eb406af3dbedfea7bf8b3e" upstream="refs/heads/brillo-m13-stable"/>
   <project groups="bdk" name="device/generic/armv7-a-neon" revision="0e7af778b59c0ff590e21fcce8cfc9176dc0d13d" upstream="refs/heads/brillo-m13-stable"/>
@@ -14,7 +14,7 @@
   <project groups="bdk" name="device/generic/x86" revision="81ce753ec0014fe404c4eec3ac6d04504356a638" upstream="refs/heads/brillo-m13-stable"/>
   <project groups="bdk" name="device/generic/x86_64" revision="fb3fa9fc21f200a77cd4b4d1df01302ade359d1c" upstream="refs/heads/brillo-m13-stable"/>
   <project groups="apq8076" name="device/qcom/common" revision="629c1720adf497f4b6c3b9353b85316e2b3df516" upstream="refs/heads/LBR.BR.1.0"/>
-  <project groups="apq8076" name="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
+  <project groups="apq8076" name="quic/la/external/live555" path="external/live555" revision="8548f97fd09ea412ffde3576a186bd0c17e2e338" upstream="refs/heads/concam-streaming.lnx.1.0-rel.1.0"/>
   <project groups="apq8076" name="kernel/lk" path="hardware/bsp/qcom/bootable/bootloader/lk" revision="d990cac2d19ed4c44d9d4e74fd95ccdabef354b5" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="kernel/msm-3.10" path="hardware/bsp/kernel/qcom/qcom-msm-3.10" revision="5a7a15b6f212fe1f742479958589b0b07edede7e" upstream="refs/heads/LBR.BR.1.0"/>
   <project name="quic/le/mdm/reboot-daemon" path="hardware/bsp/qcom/reboot-daemon" revision="ef84bd5b948563d06e9da2000155c505a70cf875" upstream="refs/heads/LBR.BR.1.0"/>
@@ -193,6 +193,6 @@
   <project groups="apq8076" name="platform/vendor/qcom-opensource/wlan/prima" path="hardware/bsp/kernel/qcom/qcom-msm-3.10/drivers/staging/prima" revision="3c8f22ca6b37226c029a8280d74a12004bdf6eb1" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_32" path="device/qcom/apq8076" revision="ec82596c5d3ea9534810096eae5cfbc754476ac3" upstream="refs/heads/LBR.BR.1.0"/>
   <project groups="apq8076" name="platform/vendor/qcom/tellurium_64" path="device/qcom/apq8076_64" revision="582467cf2324afcdd00ef2a992af19d8c70ca527" upstream="refs/heads/LBR.BR.1.0"/>
-  <project groups="bdk" name="product/google/common" revision="084b1f336dae8e49700387d9c4c33aee225154e2" upstream="refs/heads/brillo-m13-stable"/>
-  <project groups="bdk" name="product/google/example-ledflasher" revision="23d2c98ec4798d5b4d7ffe152a2fb12609c023d8" upstream="refs/heads/brillo-m13-stable"/>
+  <project groups="bdk" name="quic/la/product/google/common" path="product/google/common" revision="084b1f336dae8e49700387d9c4c33aee225154e2" upstream="refs/heads/brillo-m13-stable"/>
+  <project groups="bdk" name="quic/la/product/google/example-ledflasher" path="product/google/example-ledflasher" revision="23d2c98ec4798d5b4d7ffe152a2fb12609c023d8" upstream="refs/heads/brillo-m13-stable"/>
 </manifest>
